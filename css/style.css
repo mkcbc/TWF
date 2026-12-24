@@ -99,12 +99,42 @@
     height: 100%;
     width: 100%;
 }
-.bg-img-SINGLE {
-    position: relative; /* ✅ ensures ::after is positioned correctly */
+.hero-bg {
+    position: absolute;
     width: 100%;
     height: 100vh;
-    background: url('../img/background.jpeg') center center / cover no-repeat;
-    overflow: hidden; /* ✅ prevents pseudo-element from spilling */
+    top: 0;
+    left: 0;
+    background-position: center center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 1s ease-in-out;
+    overflow: hidden;
+}
+
+.hero-bg.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* SIX DIFFERENT BACKGROUND IMAGES */
+
+.bg-img-1 {
+    background-image: url('../img/background.jpeg');
+}
+
+.bg-img-2 {
+    background-image: url('../img/bg2.jpeg');
+}
+
+.bg-img-3 {
+    background-image: url('../img/bg3.jpeg');
+}
+
+.bg-img-3 {
+    background-image: url('../img/bg4.jpeg');
 }
 
 
@@ -158,19 +188,19 @@ background-image: url(../img/background/kenburns-bg-4.jpg);
 /* hero slider IMG BACKGROUND,
 hero content slider IMG BACKGROUND */
 .bg-img-1 {
-background-image: url(../img/background/hero-bg-1.jpg);
+background-image: url(../img/background.jpeg);
 }
 
 .bg-img-2 {
-background-image: url(../img/background/hero-bg-2.jpg);
+background-image: url(../img/bg2.jpeg);
 }
 
 .bg-img-3 {
-background-image: url(../img/background/hero-bg-3.jpg);
+background-image: url(../img/bg3.jpeg);
 }
 
-.bg-img-4 {
-background-image: url(../img/background/hero-bg-4.jpg);
+.bg-img-3 {
+background-image: url(../img/bg4.jpeg);
 }
 
 
